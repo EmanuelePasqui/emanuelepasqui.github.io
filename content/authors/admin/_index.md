@@ -20,12 +20,12 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: PhD Candidate
+###role: PhD
 
 # Organizations/Affiliations to display in Biography blox
-organizations:
-  - name: University of Padua, Torre Archimede, room 7C3
-    url: https://www.unipd.it/
+###organizations:
+###  - name: University of Padua, Torre Archimede, room 7C3
+###    url: https://www.unipd.it/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
