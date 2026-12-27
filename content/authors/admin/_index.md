@@ -95,7 +95,7 @@ education:
       *Short description*: Oil And Water and Internal Diffusion Limited Aggregation are two randomly interacting particle systems on graphs. We considered, for both, two questions:
       - the phase transition with respect to the initial particle density between the two regimes of fixation and activity;
       - internal aggregation. Oil And Water has not a complete theory about internal aggregation, hence we analyzed a conjecture and introduced a new simpler model not present in the literature, with the same cluster growth rate as Oil And Water.
-      We also compared the particles distributions on the clusters of the models and analyzed their fluctuations.
+      We also compared the particles distributions on the clusters of the models and analyzed their fluctuations. 
 #      
 #      Courses included:
 #      - lorem ipsum dolor sit amet, consectetur adipiscing elit
