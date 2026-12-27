@@ -55,7 +55,7 @@ sections:
       subtitle: ''
       text: |-
         
-        - November 2026. Talk "Hard wall repulsion for the supercritical discrete Gaussian free field in random environment", LiBERA On-line seminars.
+        - November 2026. Talk "Hard wall repulsion for the supercritical discrete Gaussian free field in random environment", LiBERA On-line Seminars.
         - June 2026. Talk "Hard wall repulsion for the discrete Gaussian free field in random environment in supercritical dimension", 45th Conference on Stochastic Processes and their Applications, Cornell University, Ithaca, New York.
         - June 2026. Talk "Hard wall repulsion for the discrete Gaussian free field in random environment in supercritical dimension", 5th Italian Meeting on Probability and Mathematical Statistics, University of Palermo, Italy. 
         - March 2026. Talk "Hard wall repulsion for the supercritical discrete Gaussian free field in random environment", Hong Kong University of Sciences and Technology, Hong Kong.
