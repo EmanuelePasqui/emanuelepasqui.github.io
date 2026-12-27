@@ -70,9 +70,9 @@ education:
       *Topic*: Probability, Statistical Mechanics.\
       *Supervisor*: [Alberto Chiarini](https://www.math.unipd.it/~chiarini/)\
       *Cosupervisor*: [Giambattista Giacomin](https://www.math.unipd.it/~giacomin/)
-    button:
-      text: Read Thesis
-      url: uploads/thesis_def.pdf #'https://example.com'
+#    button:
+#      text: 'Read Thesis'
+#      url: uploads/thesis_def.pdf #'https://example.com'
   - area: Machine Learning for Finance
     institution: University of Eastern Piedmont
     date start: 2022-04-01
@@ -82,7 +82,7 @@ education:
       - Unsupervised Learning: Clustering, PCA;
       - Neural Networks: modeling, activation function and regularization methods;
       - More advanced NN structures: Siamese Networks, AutoEncoders.
-  - area: MSc Applied Mathematics 
+  - area: MSc Applied Mathematics
     institution: Sapienza University of Rome
     date_start: 2019-09-01
     date_end: 2022-03-29
