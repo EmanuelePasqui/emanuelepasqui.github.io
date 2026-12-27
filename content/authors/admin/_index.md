@@ -62,10 +62,10 @@ interests:
   - Percolation
 
 education:
-  - area: PhD Mathematics (ongoing)
+  - area: PhD Mathematical Sciences
     institution: University of Padua
     date_start: 2023-10-04
-    date_end: ''
+    date_end: '2026-12-15'
     summary: |
       *Topic*: Probability, Statistical Mechanics.\
       *Supervisor*: [Alberto Chiarini](https://www.math.unipd.it/~chiarini/)\
