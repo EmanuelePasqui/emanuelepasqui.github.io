@@ -70,9 +70,9 @@ education:
       *Topic*: Probability, Statistical Mechanics.\
       *Supervisor*: [Alberto Chiarini](https://www.math.unipd.it/~chiarini/)\
       *Cosupervisor*: [Giambattista Giacomin](https://www.math.unipd.it/~giacomin/)
-#    button:
-#      text: 'Read Thesis'
-#      url: 'https://example.com'
+    button:
+      text: 'Read Thesis'
+      url: url: uploads/thesis_def.pdf #'https://example.com'
   - area: Machine Learning for Finance
     institution: University of Eastern Piedmont
     date start: 2022-04-01
